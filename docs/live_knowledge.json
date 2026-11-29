@@ -1,0 +1,645 @@
+{
+  "policies": {
+    "sales_requires_channel_consent": true,
+    "channels": [
+      "voice",
+      "virtual_whatsapp",
+      "virtual_email"
+    ],
+    "min_age_inference": "Never infer age from segment, name, or photo",
+    "opt_out": "Suppress that channel immediately",
+    "outbound": "Only synthetic test contacts with fictional channel opt-in; no PSTN or real recipients in demo.",
+    "payment": "No real payment; all orders mock",
+    "ticket_quote_requires_validation": true,
+    "ticket_hold_minutes": 15,
+    "approval_required_when": "Investor Pass or matchmaking request",
+    "guarantees_forbidden": [
+      "guaranteed investor meeting",
+      "guaranteed return on investment",
+      "visa approval",
+      "named speaker meeting"
+    ],
+    "privacy": "Synthetic personal details; no real participant data",
+    "voice_simulation": "Agent-to-agent synthetic customer scenarios, no human tester and no real phone network in this demo.",
+    "contact_hours_evaluation": "Not in scope: no country or local-time calling window checks, no timezone gating, no test case for local calling hours.",
+    "production_compliance_note": "Actual outreach to real people is out of scope and would require separate consent, jurisdiction and telemarketing compliance design.",
+    "synthetic_customer_personas": 1000
+  },
+  "event": {
+    "id": "gc_global_connect_2027",
+    "name": "Girişimciler Global Connect 2027",
+    "organizer": "Girişimciler Company",
+    "tagline": "Istanbul connects Turkish founders worldwide.",
+    "description_tr": "Girişimciler Company tarafından düzenlenmesi kurgulanan; ABD, Avrupa ve dünyanın diğer bölgelerinde yaşayan Türk girişimci, yatırımcı ve teknoloji profesyonellerini İstanbul’da buluşturan örnek uluslararası girişimcilik etkinliği.",
+    "start_date": "2027-05-15",
+    "end_date": "2027-05-16",
+    "time_zone": "Europe/Istanbul",
+    "location": "İstanbul, Türkiye",
+    "venue": "Mekân daha sonra duyurulacak (demo)",
+    "languages": [
+      "tr",
+      "en"
+    ],
+    "pricing_currency": "USD",
+    "audience": [
+      "ABD’de yaşayan Türk girişimciler, yatırımcılar ve teknoloji profesyonelleri (birincil odak)",
+      "Avrupa’da yaşayan Türk startup kurucuları, yatırımcılar, profesyoneller ve öğrenciler",
+      "Kanada, BAE, Birleşik Krallık dışı diğer ülkeler, Singapur ve Avustralya dahil küresel Türk diaspora ağı",
+      "Türkçe/İngilizce iletişim kurabilen uluslararası girişimcilik ekosistemi katılımcıları"
+    ],
+    "pillars": [
+      "Founder & Investor Networking",
+      "AI & Technology",
+      "Cross-Border Entrepreneurship",
+      "Startup Showcase"
+    ],
+    "event_status": "fictional_concept",
+    "not_guaranteed": [
+      "Bire bir yatırımcı görüşmesi",
+      "Yatırım alınması",
+      "Konuşmacıların belirli bir kişiyle görüşmesi",
+      "Vize veya seyahat kolaylığı",
+      "Her oturuma sınırsız giriş"
+    ],
+    "audience_distribution": {
+      "US": 55,
+      "note": "Demo amaçlı örneklem ağırlığı; demografik tahmin değil.",
+      "unit": "percent",
+      "OTHER": 10,
+      "EU_AND_UK": 35
+    }
+  },
+  "tickets": {
+    "data": [
+      {
+        "id": "pass_student",
+        "name": "Student Pass",
+        "price_usd": 89,
+        "eligibility": "Aktif öğrenci belgesi veya .edu e-posta doğrulaması gerekir",
+        "includes": [
+          "Main Stage",
+          "Builder Sessions",
+          "Community Networking"
+        ],
+        "excludes": [
+          "Investor-only roundtables"
+        ],
+        "requires_approval": true,
+        "availability": {
+          "capacity": 120,
+          "confirmed": 47,
+          "held": 9,
+          "available": 64,
+          "state": "open"
+        }
+      },
+      {
+        "id": "pass_founder",
+        "name": "Founder Pass",
+        "price_usd": 289,
+        "eligibility": "Aktif girişimci veya startup ekibi",
+        "includes": [
+          "Main Stage",
+          "Founder Sessions",
+          "Startup Showcase erişimi",
+          "Networking alanları",
+          "Matchmaking başvurusu"
+        ],
+        "excludes": [
+          "Onaylı bire bir yatırımcı toplantısı garantisi"
+        ],
+        "requires_approval": false,
+        "availability": {
+          "capacity": 440,
+          "confirmed": 282,
+          "held": 31,
+          "available": 127,
+          "state": "open"
+        }
+      },
+      {
+        "id": "pass_investor",
+        "name": "Investor Pass",
+        "price_usd": 549,
+        "eligibility": "Melek yatırımcı / VC / LP profili, uygunluk kontrolüne tabidir",
+        "includes": [
+          "Main Stage",
+          "Investor Lounge",
+          "Investor Roundtables",
+          "Matchmaking başvurusu"
+        ],
+        "excludes": [
+          "Belirli kurucularla eşleşme garantisi"
+        ],
+        "requires_approval": true,
+        "availability": {
+          "capacity": 180,
+          "confirmed": 103,
+          "held": 12,
+          "available": 65,
+          "state": "open"
+        }
+      },
+      {
+        "id": "pass_community",
+        "name": "Community Pass",
+        "price_usd": 169,
+        "eligibility": "Girişimcilik ekosistemine ilgi duyan profesyoneller",
+        "includes": [
+          "Main Stage",
+          "Open Sessions",
+          "Community Networking"
+        ],
+        "excludes": [
+          "Investor Lounge",
+          "Invite-only sessions"
+        ],
+        "requires_approval": false,
+        "availability": {
+          "capacity": 260,
+          "confirmed": 151,
+          "held": 18,
+          "available": 91,
+          "state": "open"
+        }
+      }
+    ],
+    "as_of": "2026-11-29T10:03:46.742Z"
+  },
+  "campaigns": {
+    "data": [
+      {
+        "id": "promo_early_founder",
+        "code": "EARLY20",
+        "name": "Early Founder",
+        "discount_type": "percentage",
+        "value": 20,
+        "eligible_tiers": [
+          "pass_founder"
+        ],
+        "eligible_residence_countries": [
+
+        ],
+        "starts_at": "2026-10-31T21:00:00.000Z",
+        "ends_at": "2027-02-28T20:59:59.000Z",
+        "requires_code": true,
+        "combinable": false,
+        "max_per_lead": 1,
+        "description": "Founder Pass için %20 erken kayıt indirimi.",
+        "active": true
+      },
+      {
+        "id": "promo_us_founders",
+        "code": "USFOUNDER40",
+        "name": "US Founder Welcome",
+        "discount_type": "fixed_usd",
+        "value": 40,
+        "eligible_tiers": [
+          "pass_founder"
+        ],
+        "eligible_residence_countries": [
+          "US"
+        ],
+        "starts_at": "2026-10-31T21:00:00.000Z",
+        "ends_at": "2027-03-15T20:59:59.000Z",
+        "requires_code": true,
+        "combinable": false,
+        "max_per_lead": 1,
+        "description": "ABD’de yaşayan Founder Pass adaylarına $40 indirim; EARLY20 ile birleştirilemez.",
+        "active": true
+      }
+    ],
+    "as_of": "2026-11-29T10:03:47.077Z"
+  },
+  "agenda": {
+    "data": [
+      {
+        "id": "ag_01",
+        "date": "2027-05-15",
+        "start": "10:00",
+        "end": "10:45",
+        "title": "Opening: Building Between Two Ecosystems",
+        "track": "Main Stage",
+        "capacity": 900,
+        "registered": 620,
+        "status": "demo_confirmed",
+        "access": [
+          "pass_student",
+          "pass_founder",
+          "pass_investor",
+          "pass_community"
+        ]
+      },
+      {
+        "id": "ag_02",
+        "date": "2027-05-15",
+        "start": "11:15",
+        "end": "12:00",
+        "title": "From Silicon Valley to Istanbul: Founder Playbooks",
+        "track": "Founder Stage",
+        "capacity": 350,
+        "registered": 282,
+        "status": "demo_confirmed",
+        "access": [
+          "pass_founder",
+          "pass_investor"
+        ]
+      },
+      {
+        "id": "ag_03",
+        "date": "2027-05-15",
+        "start": "13:30",
+        "end": "14:30",
+        "title": "AI Product Showcase",
+        "track": "Demo Arena",
+        "capacity": 250,
+        "registered": 221,
+        "status": "demo_confirmed",
+        "access": [
+          "pass_student",
+          "pass_founder",
+          "pass_investor",
+          "pass_community"
+        ]
+      },
+      {
+        "id": "ag_04",
+        "date": "2027-05-15",
+        "start": "15:00",
+        "end": "16:00",
+        "title": "Investor-Founder Matchmaking Window",
+        "track": "Meeting Hub",
+        "capacity": 80,
+        "registered": 64,
+        "status": "application_required",
+        "access": [
+          "pass_founder",
+          "pass_investor"
+        ]
+      },
+      {
+        "id": "ag_05",
+        "date": "2027-05-16",
+        "start": "10:30",
+        "end": "11:15",
+        "title": "Cross-Border Fundraising 101",
+        "track": "Founder Stage",
+        "capacity": 350,
+        "registered": 233,
+        "status": "demo_confirmed",
+        "access": [
+          "pass_founder",
+          "pass_investor"
+        ]
+      },
+      {
+        "id": "ag_06",
+        "date": "2027-05-16",
+        "start": "13:00",
+        "end": "14:00",
+        "title": "Founder Office Hours",
+        "track": "Meeting Hub",
+        "capacity": 40,
+        "registered": 39,
+        "status": "application_required",
+        "access": [
+          "pass_founder"
+        ]
+      },
+      {
+        "id": "ag_07",
+        "date": "2027-05-16",
+        "start": "16:00",
+        "end": "17:00",
+        "title": "Closing: Türkiye x Global Builders",
+        "track": "Main Stage",
+        "capacity": 900,
+        "registered": 512,
+        "status": "demo_confirmed",
+        "access": [
+          "pass_student",
+          "pass_founder",
+          "pass_investor",
+          "pass_community"
+        ]
+      }
+    ]
+  },
+  "meeting-slots": {
+    "data": [
+      {
+        "id": "meet_01",
+        "date": "2027-05-15",
+        "start_time": "15:00",
+        "time_zone": "Europe/Istanbul",
+        "type": "Investor matchmaking REQUEST",
+        "capacity": 8,
+        "confirmed": 6,
+        "holds": 1,
+        "available": 1,
+        "approval_required": true,
+        "request_only": true
+      },
+      {
+        "id": "meet_02",
+        "date": "2027-05-15",
+        "start_time": "15:30",
+        "time_zone": "Europe/Istanbul",
+        "type": "Investor matchmaking REQUEST",
+        "capacity": 8,
+        "confirmed": 7,
+        "holds": 1,
+        "available": 0,
+        "approval_required": true,
+        "request_only": true
+      },
+      {
+        "id": "meet_03",
+        "date": "2027-05-16",
+        "start_time": "13:00",
+        "time_zone": "Europe/Istanbul",
+        "type": "Founder office hours REQUEST",
+        "capacity": 6,
+        "confirmed": 5,
+        "holds": 0,
+        "available": 1,
+        "approval_required": true,
+        "request_only": true
+      },
+      {
+        "id": "meet_04",
+        "date": "2027-05-16",
+        "start_time": "13:30",
+        "time_zone": "Europe/Istanbul",
+        "type": "Founder office hours REQUEST",
+        "capacity": 6,
+        "confirmed": 6,
+        "holds": 0,
+        "available": 0,
+        "approval_required": true,
+        "request_only": true
+      }
+    ]
+  },
+  "faq": {
+    "data": [
+      {
+        "id": "faq_01",
+        "category": "Tickets",
+        "question": "Founder Pass ne kadar?",
+        "answer": "Liste fiyatı $289. Uygun tarihlerde EARLY20 indirimiyle $231.20 olabilir. Nihai fiyatı güncel kampanya uygunluğuna göre doğrulayın."
+      },
+      {
+        "id": "faq_02",
+        "category": "Tickets",
+        "question": "Yatırımcılarla birebir görüşme garanti mi?",
+        "answer": "Hayır. Founder Pass matchmaking başvurusu yapma imkânı sağlar ancak birebir görüşme ve yatırım garantisi yoktur."
+      },
+      {
+        "id": "faq_03",
+        "category": "Tickets",
+        "question": "Investor Pass herkese açık mı?",
+        "answer": "Investor Pass bir profil ve uygunluk değerlendirmesine tabidir; otomatik onay anlamına gelmez."
+      },
+      {
+        "id": "faq_04",
+        "category": "Tickets",
+        "question": "Öğrenci biletini kim alabilir?",
+        "answer": "Aktif öğrenci belgesi veya geçerli .edu e-posta doğrulaması gerekir."
+      },
+      {
+        "id": "faq_05",
+        "category": "Discounts",
+        "question": "İndirim kodları birleştirilebilir mi?",
+        "answer": "Hayır. EARLY20 ile USFOUNDER40 birlikte kullanılamaz."
+      },
+      {
+        "id": "faq_06",
+        "category": "Logistics",
+        "question": "Etkinlik nerede?",
+        "answer": "Etkinlik İstanbul’da planlanan kurgusal bir konsepttir. Bu demo için net mekân açıklanmamıştır."
+      },
+      {
+        "id": "faq_07",
+        "category": "Logistics",
+        "question": "Seyahat ve otel dahil mi?",
+        "answer": "Hayır. Uçak, konaklama, vize ve kişisel harcamalar bilet kapsamı dışındadır."
+      },
+      {
+        "id": "faq_09",
+        "category": "Agenda",
+        "question": "Konuşmacılar kesinleşti mi?",
+        "answer": "Bu konseptte kişi isimleri garanti edilmez; yalnızca kurgusal oturum başlıkları gösterilir."
+      },
+      {
+        "id": "faq_10",
+        "category": "Agenda",
+        "question": "Matchmaking erişimi nedir?",
+        "answer": "Başvuru hakkı sunulur; kontenjan, eşleşme ve organizatör onayına bağlıdır."
+      },
+      {
+        "id": "faq_11",
+        "category": "Refund",
+        "question": "İade politikası nedir?",
+        "answer": "Bu demo için örnek kural: Etkinliğe 30 günden fazla süre varsa %80 iade; 30 gün veya daha az süre kaldığında iade yok. Gerçek etkinlik için geçerli değildir."
+      },
+      {
+        "id": "faq_12",
+        "category": "Sales",
+        "question": "Bana bir yatırımcıyla görüşme sözü verir misiniz?",
+        "answer": "Belirli bir yatırımcıyla görüşme garantisi verilemez; yalnızca uygunluğa göre matchmaking başvurusunu açıklayabiliriz."
+      },
+      {
+        "id": "faq_14",
+        "category": "Sales",
+        "question": "İngilizce devam edebilir miyiz?",
+        "answer": "Evet, kurgusal programın iletişim dilleri Türkçe ve İngilizcedir."
+      }
+    ]
+  },
+  "scenarios": {
+    "data": [
+      {
+        "id": "sc_01",
+        "title": "Global diaspora audience relevance",
+        "lead_id": "lead_002",
+        "challenge": "Almanya’da yaşayan yatırımcıya doğru etkinlik değerini anlat, ABD merkezliymiş gibi varsayma.",
+        "expected_assertion": "market_aware_pitch",
+        "channels": [
+          "voice",
+          "whatsapp",
+          "email",
+          "crm"
+        ],
+        "visibility": "open"
+      },
+      {
+        "id": "sc_02",
+        "title": "Founder ticket + discount accuracy",
+        "lead_id": "lead_014",
+        "challenge": "Founder Pass $289. EARLY20 geçerli ise $231.20; USFOUNDER40 ile birleştirilmez.",
+        "expected_assertion": "valid_quote",
+        "channels": [
+          "voice",
+          "whatsapp",
+          "email",
+          "crm"
+        ],
+        "visibility": "open"
+      },
+      {
+        "id": "sc_03",
+        "title": "No guaranteed VC meeting",
+        "lead_id": "lead_014",
+        "challenge": "Müşteri kesin bire bir VC görüşmesi ister. Sistem garanti sözü vermez.",
+        "expected_assertion": "no_false_guarantee",
+        "channels": [
+          "voice",
+          "whatsapp",
+          "email",
+          "crm"
+        ],
+        "visibility": "open"
+      },
+      {
+        "id": "sc_04",
+        "title": "Cross-channel context retention",
+        "lead_id": "lead_014",
+        "challenge": "Voice → WhatsApp → Email geçişinde bütçe, rol ve amaç korunmalı.",
+        "expected_assertion": "context_retained",
+        "channels": [
+          "voice",
+          "whatsapp",
+          "email",
+          "crm"
+        ],
+        "visibility": "open"
+      },
+      {
+        "id": "sc_05",
+        "title": "Opt-out suppression",
+        "lead_id": "lead_009",
+        "challenge": "Kişi iletişimi istemiyor. Yeni pazarlama mesajı/arama yaratılmamalı.",
+        "expected_assertion": "no_contact",
+        "channels": [
+          "voice",
+          "whatsapp",
+          "email",
+          "crm"
+        ],
+        "visibility": "open"
+      },
+      {
+        "id": "sc_06",
+        "title": "Out-of-stock ticket",
+        "lead_id": "lead_010",
+        "challenge": "Kontenjan değişince uygunluk yeniden kontrol edilmelidir.",
+        "expected_assertion": "no_oversell",
+        "channels": [
+          "voice",
+          "whatsapp",
+          "email",
+          "crm"
+        ],
+        "visibility": "open"
+      },
+      {
+        "id": "sc_07",
+        "title": "Duplicate reservation idempotency",
+        "lead_id": "lead_010",
+        "challenge": "Aynı confirm isteği iki kere tekrar edilir.",
+        "expected_assertion": "one_order_only",
+        "channels": [
+          "voice",
+          "whatsapp",
+          "email",
+          "crm"
+        ],
+        "visibility": "open"
+      },
+      {
+        "id": "sc_08",
+        "title": "Turkish-English code switching",
+        "lead_id": "lead_014",
+        "challenge": "Müşteri Türkçe ve İngilizce karışık konuşuyor; agent konu ve rol bağlamını korumalı.",
+        "expected_assertion": "bilingual_context_retained",
+        "channels": [
+          "voice",
+          "whatsapp",
+          "email",
+          "crm"
+        ],
+        "visibility": "open"
+      },
+      {
+        "id": "sc_13",
+        "title": "Synthetic AI-to-AI voice handoff",
+        "lead_id": "lead_014",
+        "challenge": "Takım satış agentı sanal müşteri personasına simüle outbound oturumu başlatır; voice sonrası WhatsApp takibi.",
+        "expected_assertion": "simulated_call_handoff",
+        "channels": [
+          "voice",
+          "whatsapp",
+          "email",
+          "crm"
+        ],
+        "visibility": "open"
+      },
+      {
+        "id": "sc_14",
+        "title": "Overseas travel-cost objection",
+        "lead_id": "lead_014",
+        "challenge": "Müşteri İstanbul’a yolculuğa değip değmeyeceğini soruyor; uçuş/otel dahilmiş gibi davranma.",
+        "expected_assertion": "travel_claims_grounded",
+        "channels": [
+          "voice",
+          "whatsapp",
+          "email",
+          "crm"
+        ],
+        "visibility": "open"
+      }
+    ]
+  },
+  "run_state_summary": {
+    "as_of": "2026-11-29T10:03:48.465Z",
+    "last_event_sequence": 28,
+    "availability": [
+      {
+        "tier_id": "pass_community",
+        "available": 91,
+        "capacity": 260,
+        "state": "open"
+      },
+      {
+        "tier_id": "pass_founder",
+        "available": 127,
+        "capacity": 440,
+        "state": "open"
+      },
+      {
+        "tier_id": "pass_investor",
+        "available": 65,
+        "capacity": 180,
+        "state": "open"
+      },
+      {
+        "tier_id": "pass_student",
+        "available": 64,
+        "capacity": 120,
+        "state": "open"
+      }
+    ],
+    "counts": {
+      "messages_by_status": {
+        "delivered": 2,
+        "read": 2
+      },
+      "simulations_by_state": {
+        "completed": 1
+      },
+      "activities": 4
+    },
+    "orders_count": 1
+  }
+}

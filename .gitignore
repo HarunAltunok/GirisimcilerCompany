@@ -1,0 +1,13 @@
+.env
+*.db
+*.db-wal
+*.db-shm
+__pycache__/
+*.pyc
+.pytest_cache/
+runs/
+.DS_Store
+.venv/
+venv/
+.ruff_cache/
+.kill_switch

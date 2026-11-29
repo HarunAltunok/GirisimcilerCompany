@@ -1,0 +1,3 @@
+# Çekirdek sistem yalnızca Python 3.10+ standart kütüphanesiyle (sıfır bağımlılık) çalışır.
+# İsteğe bağlı araçlar (geliştirme / test için):
+pytest>=8.0.0
